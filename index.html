@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: #12c2e9;
+            /* fallback for old browsers */
+            background: -webkit-linear-gradient(to right, #f64f59, #c471ed, #12c2e9);
+            /* Chrome 10-25, Safari 5.1-6 */
+            background: linear-gradient(to right, #f64f59, #c471ed, #12c2e9);
+            /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+        }
+        .container{
+            /*if you want blur -->  backdrop-filter: blur(20px)*/
+            width: 35%;
+            margin: 10% auto 0% auto;
+            border: 1px solid rgb(1, 1, 49);
+            border-left-style:none;
+            border-right-style: none;
+            text-align: center;
+            padding-bottom: 20px;
+            font-family: monospace;
+        }
+        .title{
+            font-size: 2rem;
+            color: black;
+        }
+        .form{
+            margin-top : 10px;
+        }
+        .form input{
+            padding: 10px;
+            width: 75%;
+            background-color: inherit;
+            color: rgb(1, 1, 49);
+            border: none;
+            border-width: 2px;
+            border-bottom-style:solid;
+            outline: none;
+        }
+        .form input::placeholder{
+            color: black;
+        }
+        .radio-group,
+        .check-group{
+            width: 85%;
+            margin: 10px auto;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+        .form-date{
+            margin-top: 10px;
+        }
+        .but a{
+            font-size: large;
+            text-decoration: none;
+            color: white;
+            font-family: monospace;
+        }
+        .but button{
+            background-color:rgb(1, 1, 49);
+            border: none;
+            width: 60%;
+            margin-top: 25px;
+            padding: 10px;
+            cursor: pointer;
+        }
+        label{
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form class="container">
+        <p class="title">Register to view</p>
+        <div class="form">
+            <input type="text" name="text" placeholder="Enter Your Nmae"/>
+        </div>
+        <div class="form">
+            <input type="number" placeholder="Mobile number">
+        </div>
+        <div class="form">
+            <input type="email" name="email" placeholder="Enter Email"/>
+        </div>
+        <div class="form">
+            <input type="password" name="password" placeholder="Enter password"/>
+        </div>
+        <div class="form">
+            <input type="password" name="password" placeholder="confirm password"/>
+        </div>
+        <div class="form-date">
+            <input type="date" name="dateofbirth"/>
+        </div>
+        <div class="radio-group">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+            <label><input type="radio" name="gender"> othres</label>
+        </div>
+        <div class="check-group">
+            <label><input type="checkbox"> 10th</label>
+            <label><input type="checkbox"> Inter</label>
+            <label><input type="checkbox"> Deploma</label>
+            <label><input type="checkbox"> Btech</label>
+        </div>
+        <div class="form">
+            <input type="file">
+        </div>
+        <div class="form">
+            <select>
+                <option>Select your city</option>
+                <option>Hyderabad</option>
+                <option>Vijayawada</option>
+                <option>Vizag</option>
+                <option>Chennai</option>
+                <option>Machilipatnam</option>
+            </select>
+        </div>
+        <div class="but">
+            <button>
+                <a href="./login.html">Register</a>
+            </button>
+        </div>
+    </form>
+</body>
+</html>
